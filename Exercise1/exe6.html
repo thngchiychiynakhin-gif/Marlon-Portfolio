@@ -1,51 +1,67 @@
 <!DOCTYPE html>
-<html lang="th">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>6740011026 Pattaraporn Profile</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Click Counter</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f4f7f6;
+            font-family: sans-serif;
+        }
+        .counter-container {
+            text-align: center;
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        #clickCount {
+            font-size: 3rem;
+            font-weight: bold;
+            color: #2d3436;
+            margin-bottom: 1rem;
+        }
+        #clickButton {
+            padding: 12px 24px;
+            font-size: 1.2rem;
+            background-color: #0984e3;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        #clickButton:hover {
+            background-color: #074b83;
+        }
+    </style>
 </head>
-<body class="bg-white p-10 font-sans">
+<body>
 
-    <div class="max-w-2xl mx-auto grid grid-cols-2 gap-8 items-start">
+    <div class="counter-container">
+        <div id="clickCount">0</div>
         
-        <div class="space-y-4">
-            <h1 class="text-5xl font-bold text-black flex items-baseline">
-                Pattaraporn
-            </h1>
-
-            <div class="ml-10">
-                <p class="text-xl text-gray-800">Age: 20</p>
-                <p class="text-xl text-gray-800 font-serif">Thongchai</p>
-            </div>
-
-            <div class="mt-10">
-                <h2 class="text-3xl font-semibold text-black flex items-baseline">
-                    Hobby
-                </h2>
-
-                <ul class="ml-10 mt-4 space-y-2 text-xl text-gray-800">
-                    <li class="flex gap-2"><span>I:</span> Play games</li>
-                    <li class="flex gap-2"><span>I:</span> Draw pictures</li>
-                    <li class="flex gap-2"><span>I:</span> Read books</li> 
-    
-                </ul>
-            </div>
-        </div>
-
-        <div class="flex flex-col items-center">
-            <div class="bg-gray-300 w-[200px] h-[200px] rounded-2xl flex items-center justify-center shadow-inner overflow-hidden">
-                <img src="https://i.postimg.cc/rppHH8VP/unnamed.jpg" 
-                     alt="Profile Picture" 
-                     class="w-full h-full object-cover"> 
-            </div>
-            <div class="mt-4 text-sm text-gray-500 text-left w-[200px]">
-                <p class="font-bold text-gray-400">Profile Image</p>
-            </div>
-        </div>
-
+        <button id="clickButton">Click Me!</button>
     </div>
+
+    <script>
+        
+        let count = 0;
+        const clickButton = document.getElementById('clickButton');
+        const clickDisplay = document.getElementById('clickCount');
+
+      
+        clickButton.addEventListener('click', function() {
+            count++;
+            clickDisplay.innerText = count;
+        });
+    </script>
 
 </body>
 </html>

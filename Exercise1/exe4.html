@@ -1,50 +1,78 @@
 <!DOCTYPE html>
-<html lang="th">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>6740011026 Pattaraporn Profile</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+<html lang="en">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f5f7fa;
+            font-family: 'Inter', sans-serif;
+        }
+        .profile-card {
+            width: 320px;
+            background-color: #ffffff;
+            border-radius: 20px;
+            padding: 40px 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        .profile-picture {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            display: block; 
+            margin: 0 auto 20px auto; 
+            border: 5px solid #f0f4f8;
+        }
+        .profile-name {
+            font-size: 24px;
+            font-weight: 700;
+            color: #2d3748;
+            margin-bottom: 8px;
+        }
+        .profile-title {
+            font-size: 16px;
+            color: #718096;
+            margin-bottom: 25px;
+            font-weight: 500;
+        }
+        .contact-button {
+            background-color: #4a90e2;
+            color: #ffffff;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(74, 144, 226, 0.2);
+        }
+
+        .contact-button:hover {
+            background-color: #357abd;
+            transform: translateY(-3px);
+            box-shadow: 0 7px 14px rgba(74, 144, 226, 0.3);
+        }
+    </style>
 </head>
-<body class="bg-white p-10 font-sans">
+<body>
 
-    <div class="max-w-2xl mx-auto grid grid-cols-2 gap-8 items-start">
+    <div class="profile-card">
+        <img src="https://i.postimg.cc/rppHH8VP/unnamed.jpg" alt="Profile Image" class="profile-picture">
         
-        <div class="space-y-4">
-            <h1 class="text-5xl font-bold text-black flex items-baseline">
-                Pattaraporn
-            </h1>
-
-            <div class="ml-10">
-                <p class="text-xl text-gray-800">Age: 20</p>
-                <p class="text-xl text-gray-800 font-serif">Thongchai</p>
-            </div>
-
-            <div class="mt-10">
-                <h2 class="text-3xl font-semibold text-black flex items-baseline">
-                    Hobby
-                </h2>
-
-                <ul class="ml-10 mt-4 space-y-2 text-xl text-gray-800">
-                    <li class="flex gap-2"><span>I:</span> Play games</li>
-                    <li class="flex gap-2"><span>I:</span> Draw pictures</li>
-                    <li class="flex gap-2"><span>I:</span> Read books</li> 
-    
-                </ul>
-            </div>
-        </div>
-
-        <div class="flex flex-col items-center">
-            <div class="bg-gray-300 w-[200px] h-[200px] rounded-2xl flex items-center justify-center shadow-inner overflow-hidden">
-                <img src="https://i.postimg.cc/rppHH8VP/unnamed.jpg" 
-                     alt="Profile Picture" 
-                     class="w-full h-full object-cover"> 
-            </div>
-            <div class="mt-4 text-sm text-gray-500 text-left w-[200px]">
-                <p class="font-bold text-gray-400">Profile Image</p>
-            </div>
-        </div>
-
+        <div class="profile-name">Pattaraporn Warintarawej</div>
+        <div class="profile-title">IT Student & Web Developer</div>
+        
+        <button class="contact-button">Contact Me</button>
     </div>
 
 </body>

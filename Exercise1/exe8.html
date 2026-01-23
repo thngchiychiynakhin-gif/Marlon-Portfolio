@@ -1,51 +1,56 @@
 <!DOCTYPE html>
-<html lang="th">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>6740011026 Pattaraporn Profile</title>
+    <title>Responsive Product Cards</title>
     <script src="https://cdn.tailwindcss.com"></script>
-</head>
-<body class="bg-white p-10 font-sans">
-
-    <div class="max-w-2xl mx-auto grid grid-cols-2 gap-8 items-start">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
         
-        <div class="space-y-4">
-            <h1 class="text-5xl font-bold text-black flex items-baseline">
-                Pattaraporn
-            </h1>
+        .product-card .product-hover-overlay {
+            opacity: 0;
+            transition: all 0.4s ease-in-out;
+            transform: translateY(20px);
+        }
 
-            <div class="ml-10">
-                <p class="text-xl text-gray-800">Age: 20</p>
-                <p class="text-xl text-gray-800 font-serif">Thongchai</p>
+        .product-card:hover .product-hover-overlay {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 p-6 md:p-12">
+
+    <div class="max-w-7xl mx-auto">
+        <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">Featured Products</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+            
+            <div class="product-card group relative bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 cursor-pointer">
+                
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=500" alt="Product Name" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    
+                    <div class="product-hover-overlay absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center p-4">
+                        <div class="text-center">
+                            <button class="bg-white text-gray-900 px-6 py-2 rounded-full font-semibold mb-2 hover:bg-gray-100 transition-colors">Quick View</button>
+                            <p class="text-white text-sm">See full technical specs</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-6">
+                    <span class="text-xs font-bold text-blue-600 uppercase tracking-widest">Audio</span>
+                    <h3 class="text-xl font-bold text-gray-800 mt-2">Premium Headphones</h3>
+                    <div class="flex items-center justify-between mt-4">
+                        <p class="text-2xl font-bold text-gray-900">$299.00</p>
+                        <button class="bg-blue-600 text-white p-2 rounded-lg hover:bg-blue-700 transition-colors" aria-label="Add to cart">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
             </div>
-
-            <div class="mt-10">
-                <h2 class="text-3xl font-semibold text-black flex items-baseline">
-                    Hobby
-                </h2>
-
-                <ul class="ml-10 mt-4 space-y-2 text-xl text-gray-800">
-                    <li class="flex gap-2"><span>I:</span> Play games</li>
-                    <li class="flex gap-2"><span>I:</span> Draw pictures</li>
-                    <li class="flex gap-2"><span>I:</span> Read books</li> 
-    
-                </ul>
-            </div>
-        </div>
-
-        <div class="flex flex-col items-center">
-            <div class="bg-gray-300 w-[200px] h-[200px] rounded-2xl flex items-center justify-center shadow-inner overflow-hidden">
-                <img src="https://i.postimg.cc/rppHH8VP/unnamed.jpg" 
-                     alt="Profile Picture" 
-                     class="w-full h-full object-cover"> 
-            </div>
-            <div class="mt-4 text-sm text-gray-500 text-left w-[200px]">
-                <p class="font-bold text-gray-400">Profile Image</p>
-            </div>
-        </div>
-
-    </div>
-
-</body>
-</html>
