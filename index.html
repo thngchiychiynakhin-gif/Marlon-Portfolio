@@ -7,13 +7,16 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         html { scroll-behavior: smooth; }
+        /* สไตล์เพิ่มเติมสำหรับเมนูมือถือ */
+        #mobile-menu.hidden { display: none; }
     </style>
 </head>
-<body class="text-gray-800">
+<body class="text-gray-800 bg-white">
 
     <nav class="fixed top-0 w-full bg-white shadow-md z-50">
         <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
             <h1 class="font-bold text-xl text-blue-600">Marlon</h1>
+            
             <ul class="hidden md:flex gap-6 text-sm font-medium">
                 <li><a href="#home" class="hover:text-blue-600 transition">Home</a></li>
                 <li><a href="#about" class="hover:text-blue-600 transition">About</a></li>
@@ -22,58 +25,73 @@
                 <li><a href="#work" class="hover:text-blue-600 transition">Work</a></li>
                 <li><a href="#contact" class="hover:text-blue-600 transition">Contact</a></li>
             </ul>
+
+            <button id="menu-btn" class="md:hidden text-gray-600 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 p-4 shadow-lg">
+            <ul class="flex flex-col gap-4 text-sm font-medium">
+                <li><a href="#home" class="block hover:text-blue-600">Home</a></li>
+                <li><a href="#about" class="block hover:text-blue-600">About</a></li>
+                <li><a href="#skills" class="block hover:text-blue-600">Skills</a></li>
+                <li><a href="exercises/mainExercise.html" class="block hover:text-blue-600">Exercises</a></li>
+                <li><a href="#work" class="block hover:text-blue-600">Work</a></li>
+                <li><a href="#contact" class="block hover:text-blue-600">Contact</a></li>
+            </ul>
         </div>
     </nav>
 
-    <section id="home" class="min-h-screen flex items-center pt-16">
-        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center p-6">
-            <div>
-                <h1 class="text-5xl font-extrabold leading-tight">
+    <section id="home" class="min-h-screen flex items-center pt-20 px-6">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+            <div class="text-center md:text-left order-2 md:order-1">
+                <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
                     Hi,<br>
                     I am <span class="text-blue-600">Wave</span><br>
                     and I'm an IT student
                 </h1>
-                <p class="mt-2 text-gray-500 font-bold">CaMach</p> <a href="#contact" class="inline-block bg-blue-600 text-white px-8 py-3 rounded-full shadow-lg hover:bg-blue-700 mt-8 transition">
+                <p class="mt-2 text-gray-500 font-bold">CaMach</p> 
+                <a href="#contact" class="inline-block bg-blue-600 text-white px-8 py-3 rounded-full shadow-lg hover:bg-blue-700 mt-8 transition">
                     Contact Me
                 </a>
             </div>
-            <div class="flex justify-center">
+            <div class="flex justify-center order-1 md:order-2">
                 <img src="https://i.postimg.cc/rppHH8VP/unnamed.jpg" 
-                     alt="Marlon Profile" class="w-80 h-80 object-cover rounded-full border-8 border-white shadow-2xl">
+                     alt="Marlon Profile" class="w-64 h-64 md:w-80 md:h-80 object-cover rounded-full border-8 border-white shadow-2xl">
             </div>
         </div>
     </section>
 
-    <section id="about" class="py-20 bg-gray-50">
-        <div class="max-w-6xl mx-auto p-6">
+    <section id="about" class="py-20 bg-gray-50 px-6">
+        <div class="max-w-6xl mx-auto">
             <h2 class="text-3xl font-bold mb-10 flex items-center">
-                <span class="w-10 h-1 bg-blue-600 mr-4"></span>→ About
+                <span class="w-10 h-1 bg-blue-600 mr-4"></span>About
             </h2>
             <div class="grid md:grid-cols-2 gap-12 items-start">
                 <div>
-                    <img src="https://i.postimg.cc/rppHH8VP/unnamed.jpg" alt="Work Setup" class="rounded-2xl shadow-xl mb-6">
+                    <img src="https://i.postimg.cc/rppHH8VP/unnamed.jpg" alt="Work Setup" class="rounded-2xl shadow-xl mb-6 w-full">
                     <p class="text-gray-600 leading-relaxed text-lg">
-                       I am a second-year student in Information Technology, 
-                       Faculty of Science and Industrial Technology, Prince of Songkla University, 
-                       Surat Thani Campus. I am 20 years .
+                       I am a second-year student in Information Technology, Prince of Songkla University, 
+                       Surat Thani Campus. I am 20 years old.
                     </p>
                 </div>
                 
-                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 overflow-x-auto">
                     <h3 class="text-xl font-bold mb-4 text-blue-600">Education</h3>
-                    <table class="w-full text-left">
+                    <table class="w-full text-left min-w-[300px]">
                         <thead>
                             <tr class="border-b">
                                 <th class="py-2">Year</th>
-                                <th class="py-2">University Education</th>
+                                <th class="py-2">University</th>
                                 <th class="py-2">Degree</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr class="border-b">
                                 <td class="py-3">2024</td>
-                                <td class="py-3 text-sm">PSU Surat Thani Campus</td>
-                                <td class="py-3 text-sm">Bachelor's Degree</td>
+                                <td class="py-3 text-sm">PSU Surat Thani</td>
+                                <td class="py-3 text-sm">Bachelor's</td>
                             </tr>
                         </tbody>
                     </table>
@@ -82,68 +100,71 @@
         </div>
     </section>
 
-    <section id="skills" class="py-20">
-        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 p-6 items-center">
+    <section id="skills" class="py-20 px-6">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
             <div>
                 <h2 class="text-3xl font-bold mb-4 flex items-center">
-                    <span class="w-10 h-1 bg-blue-600 mr-4"></span>→ Skills
+                    <span class="w-10 h-1 bg-blue-600 mr-4"></span>Skills
                 </h2>
-                <h3 class="text-xl font-semibold mb-2">Professional Skills</h3> <p class="text-gray-500 mb-8 text-sm">
-                    Lorem ipsum dolor sit amet corbocsetur adipiscing elt gom sobe in compressio acique-dil.
-                </p> <div class="space-y-6">
+                <div class="space-y-6">
                     <div>
                         <div class="flex justify-between mb-2 font-bold"><span>HTML</span><span>40%</span></div>
-                        <div class="w-full bg-gray-200 rounded-full h-2.5">
-                            <div class="bg-blue-600 h-2.5 rounded-full" style="width: 40%"></div>
-                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2.5"><div class="bg-blue-600 h-2.5 rounded-full" style="width: 40%"></div></div>
                     </div>
                     <div>
                         <div class="flex justify-between mb-2 font-bold"><span>CSS</span><span>40%</span></div>
-                        <div class="w-full bg-gray-200 rounded-full h-2.5">
-                            <div class="bg-blue-600 h-2.5 rounded-full" style="width: 40%"></div>
-                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2.5"><div class="bg-blue-600 h-2.5 rounded-full" style="width: 40%"></div></div>
                     </div>
                     <div>
-                        <div class="flex justify-between mb-2 font-bold"><span>JAVASCRIPT</span><span>60%</span></div> <div class="w-full bg-gray-200 rounded-full h-2.5">
-                            <div class="bg-blue-600 h-2.5 rounded-full" style="width: 60%"></div>
-                        </div>
+                        <div class="flex justify-between mb-2 font-bold"><span>JAVASCRIPT</span><span>60%</span></div> 
+                        <div class="w-full bg-gray-200 rounded-full h-2.5"><div class="bg-blue-600 h-2.5 rounded-full" style="width: 60%"></div></div>
                     </div>
                 </div>
             </div>
-            <img src="/images/7.jpg" class="rounded-2xl shadow-xl">
-        </div>
-    </section>
-
-    <section id="work" class="py-20 bg-gray-50">
-        <div class="max-w-6xl mx-auto p-6">
-            <h2 class="text-3xl font-bold text-center mb-12">→ Work</h2>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <img src="/images/1.png" class="rounded-xl shadow-md hover:scale-105 transition duration-300">
-                <img src="/images/2.png" class="rounded-xl shadow-md hover:scale-105 transition duration-300">
-                <img src="/images/3.png" class="rounded-xl shadow-md hover:scale-105 transition duration-300">
+            <div class="hidden md:block">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" class="rounded-2xl shadow-xl">
             </div>
         </div>
     </section>
 
-    <section id="contact" class="py-20">
-        <div class="max-w-md mx-auto p-6 w-full text-center">
-            <h2 class="text-3xl font-bold mb-8">→ Contact</h2>
-            <form class="bg-white p-8 rounded-2xl shadow-2xl space-y-4 border border-gray-100">
-                <div class="text-left">
-                    <label class="block text-sm font-bold mb-2">Message</label> <input type="text" placeholder="Marlon" class="w-full p-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600">
-                </div>
-                <input type="email" placeholder="Email" class="w-full p-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600">
-                <textarea placeholder="Your Message" rows="4" class="w-full p-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600"></textarea>
-                <button type="submit" class="bg-blue-600 text-white w-full py-3 rounded-lg font-bold hover:bg-blue-700 transition">
-                    Send
-                </button>
+    <section id="work" class="py-20 bg-gray-50 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">Work</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                <img src="/images/1.png" class="rounded-xl shadow-md hover:scale-105 transition duration-300">
+                <img src="/images/2.png" class="rounded-xl shadow-md hover:scale-105 transition duration-300">
+                <img src="/images/616871306_2455042144953532_2055561306183610805_n.jpg" class="rounded-xl shadow-md hover:scale-105 transition duration-300">
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 px-6">
+        <div class="max-w-md mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-8">Contact</h2>
+            <form class="bg-white p-6 md:p-8 rounded-2xl shadow-2xl space-y-4 border border-gray-100">
+                <input type="text" placeholder="Name" class="w-full p-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-blue-600 outline-none">
+                <input type="email" placeholder="Email" class="w-full p-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-blue-600 outline-none">
+                <textarea placeholder="Your Message" rows="4" class="w-full p-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-blue-600 outline-none"></textarea>
+                <button type="submit" class="bg-blue-600 text-white w-full py-3 rounded-lg font-bold hover:bg-blue-700 transition">Send</button>
             </form>
         </div>
     </section>
+
     <footer class="bg-gray-900 text-white py-12 text-center">
         <div class="flex justify-center gap-8 mb-6">
-            <a href="#" class="text-2xl font-bold hover:text-blue-400">f</a> <a href="#" class="text-2xl font-bold hover:text-blue-400 italic">in</a> </div>
-        </footer>
+    </footer>
 
+    <script>
+        const btn = document.getElementById('menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        })
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
 </body>
 </html>
